@@ -40,8 +40,8 @@ StudyPlan es una app móvil (Android y iPhone) para que los estudiantes registre
 | Entregable | Enlace |
 |---|---|
 | App publicada en Uptodown | [StudyPlan en Uptodown](ENLACE_UPTODOWN) |
-| Pruebas con usuarios (respuestas y análisis) | [Resultados de las pruebas](ENLACE_PRUEBAS) |
-| Video de Diego (explicación de código) | [Video de Diego](ENLACE_VIDEO_DIEGO) |
+| Pruebas con usuarios (respuestas y análisis) | [Resultados de las pruebas](https://docs.google.com/spreadsheets/d/1bS_NGSO3ynSdGH16pKylrYu30uNFfOM24RPXhjZgljk/edit?resourcekey=&gid=88181738#gid=88181738) |(https://docs.google.com/forms/d/e/1FAIpQLSeMswtyZgr23KRnBHiq-5eyd-sWzg91nStPUA4JrkbsCZ9RuA/viewform?usp=header)
+| Video de Diego (explicación de código) | [Video de Diego](https://youtu.be/5ZsgCYnUvlU) |
 | Video de Kinberly (explicación de código) | [Video de Kinberly](ENLACE_VIDEO_KINBERLY) |
 | Video del cliente y carta de agradecimiento | [Video del cliente](ENLACE_VIDEO_CLIENTE) · [Carta](docs/carta_agradecimiento.pdf) |
 | Diagramas UML | [docs/UML.md](docs/UML.md) |
@@ -304,7 +304,7 @@ Lista obtenida del APK final con `aapt dump permissions`. StudyPlan **no** pide 
 
 ## Pruebas con usuarios
 
-Cada integrante probó la app con **10 usuarios** (20 en total), que la usaron en su propio teléfono y contestaron un formulario de usabilidad de 18 preguntas: 16 en escala del 1 (totalmente en desacuerdo) al 7 (totalmente de acuerdo), sobre facilidad de uso, claridad de la información, mensajes de error y satisfacción general, más 2 sobre la descarga e instalación, un comentario libre y una foto de evidencia.
+Cada integrante probó la app con aprox de 7 a 8 ** 15 usuarios** (15 en total), que la usaron en su propio teléfono y contestaron un formulario de usabilidad de 18 preguntas: 16 en escala del 1 (totalmente en desacuerdo) al 7 (totalmente de acuerdo), sobre facilidad de uso, claridad de la información, mensajes de error y satisfacción general, más 2 sobre la descarga e instalación, un comentario libre y una foto de evidencia.
 
 - Respuestas, gráficas y análisis: **[Resultados de las pruebas](ENLACE_PRUEBAS)**
 - Principales hallazgos: *(completar con el análisis)*
