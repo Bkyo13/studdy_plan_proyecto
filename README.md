@@ -59,9 +59,6 @@ StudyPlan es una app móvil (Android y iPhone) para que los estudiantes registre
 |---|---|---|---|
 | ![Asistente](docs/capturas/asistente.png) | ![Tutor](docs/capturas/tutor.png) | ![Login](docs/capturas/login.png) | ![Splash](docs/capturas/splash.png) |
 
----|---|---|---|
-| ![Inicio](docs/capturas/inicio.png) | ![Detalle](docs/capturas/detalle.png) | ![Calendario](docs/capturas/calendario.png) | ![Completadas](docs/capturas/hechas.png) |
-
 | Logros | Asistente IA | Panel del tutor |
 |---|---|---|
 | ![Logros](docs/capturas/logros.png) | ![Asistente](docs/capturas/asistente.png) | ![Tutor](docs/capturas/tutor.png) |
