@@ -40,9 +40,9 @@ StudyPlan es una app móvil (Android y iPhone) para que los estudiantes registre
 | Entregable | Enlace |
 |---|---|
 | App publicada en Uptodown | [StudyPlan en Uptodown](ENLACE_UPTODOWN) |
-| Pruebas con usuarios (respuestas y análisis) | [Resultados de las pruebas](https://docs.google.com/spreadsheets/d/1bS_NGSO3ynSdGH16pKylrYu30uNFfOM24RPXhjZgljk/edit?resourcekey=&gid=88181738#gid=88181738) |(https://docs.google.com/forms/d/e/1FAIpQLSeMswtyZgr23KRnBHiq-5eyd-sWzg91nStPUA4JrkbsCZ9RuA/viewform?usp=header)
+| Pruebas con usuarios (respuestas y análisis) | [Resultados de las pruebas](https://docs.google.com/spreadsheets/d/1bS_NGSO3ynSdGH16pKylrYu30uNFfOM24RPXhjZgljk/edit?resourcekey=&gid=88181738#gid=88181738) |
 | Video de Diego (explicación de código) | [Video de Diego](https://youtu.be/5ZsgCYnUvlU) |
-| Video de Kinberly (explicación de código) | [Video de Kinberly](ENLACE_VIDEO_KINBERLY) |
+| Video de Kinberly (explicación de código) | [Video de Kinberly](https://www.youtube.com/watch?v=NBemN9G19V8) |
 | Video del cliente y carta de agradecimiento | [Video del cliente](ENLACE_VIDEO_CLIENTE) · [Carta](docs/carta_agradecimiento.pdf) |
 | Diagramas UML | [docs/UML.md](docs/UML.md) |
 | Política de privacidad | [docs/PRIVACIDAD.md](docs/PRIVACIDAD.md) |
