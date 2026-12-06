@@ -9,37 +9,62 @@ StudyPlan es una app móvil (Android y iPhone) para que los estudiantes registre
 | **Escuela** | Universidad Tecnológica del Norte de Guanajuato (UTNG) |
 | **Carrera** | TSU en Desarrollo de Software Multiplataforma · Grupo GTID-243 |
 | **Materia** | Desarrollo de Aplicaciones Móviles |
-| **Equipo** | Diego Hernández Bautista · Kinberly Daniela Jaimes|
-| **Plataformas** | Android (APK) · iPhone (instalada desde Xcode) |
+| **Equipo** | Diego Hernández Bautista · Kinberly Daniela Jaimes |
+| **Plataformas** | Android (APK en Uptodown) · iPhone (instalada desde Xcode) |
+| **Descarga** | [StudyPlan en Uptodown](ENLACE_UPTODOWN) |
 | **Identificador** | `com.diegohernandez.studyplan` |
 
 ---
 
 ## Índice
 
-1. [Capturas](#capturas)
-2. [Funciones](#funciones)
-3. [Sistema de XP, niveles y logros](#sistema-de-xp-niveles-y-logros)
-4. [Tecnologías](#tecnologías)
-5. [Arquitectura y estructura](#arquitectura-y-estructura)
-6. [Datos y seguridad](#datos-y-seguridad)
-7. [Instalación y ejecución](#instalación-y-ejecución)
-8. [Administración del proyecto](#administración-del-proyecto)
-9. [Limitaciones conocidas](#limitaciones-conocidas)
-10. [Cómo trabajamos](#cómo-trabajamos)
-11. [Privacidad](#privacidad)
+1. [Entregables](#entregables)
+2. [Capturas](#capturas)
+3. [Funciones](#funciones)
+4. [Sistema de XP, niveles y logros](#sistema-de-xp-niveles-y-logros)
+5. [Tecnologías](#tecnologías)
+6. [Arquitectura y estructura](#arquitectura-y-estructura)
+7. [Datos y seguridad](#datos-y-seguridad)
+8. [Distribución y ficha técnica](#distribución-y-ficha-técnica)
+9. [Pruebas con usuarios](#pruebas-con-usuarios)
+10. [Instalación y ejecución](#instalación-y-ejecución)
+11. [Administración del proyecto](#administración-del-proyecto)
+12. [Limitaciones conocidas](#limitaciones-conocidas)
+13. [Cómo trabajamos](#cómo-trabajamos)
+14. [Privacidad](#privacidad)
+
+---
+
+## Entregables
+
+| Entregable | Enlace |
+|---|---|
+| App publicada en Uptodown | [StudyPlan en Uptodown](ENLACE_UPTODOWN) |
+| Pruebas con usuarios (respuestas y análisis) | [Resultados de las pruebas](ENLACE_PRUEBAS) |
+| Video de Diego (explicación de código) | [Video de Diego](ENLACE_VIDEO_DIEGO) |
+| Video de Kinberly (explicación de código) | [Video de Kinberly](ENLACE_VIDEO_KINBERLY) |
+| Video del cliente y carta de agradecimiento | [Video del cliente](ENLACE_VIDEO_CLIENTE) · [Carta](docs/carta_agradecimiento.pdf) |
+| Diagramas UML | [docs/UML.md](docs/UML.md) |
+| Política de privacidad | [docs/PRIVACIDAD.md](docs/PRIVACIDAD.md) |
 
 ---
 
 ## Capturas
 
-| Inicio | Detalle con pasos | Calendario | Logros |
+| Inicio | Calendario | Completadas | Logros |
 |---|---|---|---|
-| ![Inicio](docs/capturas/inicio.png) | ![Detalle](docs/capturas/detalle.png) | ![Calendario](docs/capturas/calendario.png) | ![Logros](docs/capturas/logros.png) |
+| ![Inicio](docs/capturas/inicio.png) | ![Calendario](docs/capturas/calendario.png) | ![Completadas](docs/capturas/hechas.png) | ![Logros](docs/capturas/logros.png) |
 
-| Asistente IA | Panel del tutor | Admin: materias | Login |
+| Asistente IA | Panel del tutor | Inicio de sesión | Pantalla de carga |
 |---|---|---|---|
-| ![Asistente](docs/capturas/asistente.png) | ![Tutor](docs/capturas/tutor.png) | ![Admin](docs/capturas/admin.png) | ![Login](docs/capturas/login.png) |
+| ![Asistente](docs/capturas/asistente.png) | ![Tutor](docs/capturas/tutor.png) | ![Login](docs/capturas/login.png) | ![Splash](docs/capturas/splash.png) |
+
+---|---|---|---|
+| ![Inicio](docs/capturas/inicio.png) | ![Detalle](docs/capturas/detalle.png) | ![Calendario](docs/capturas/calendario.png) | ![Completadas](docs/capturas/hechas.png) |
+
+| Logros | Mi progreso | Asistente IA | Panel del tutor |
+|---|---|---|---|
+| ![Logros](docs/capturas/logros.png) | ![Mi progreso](docs/capturas/progreso.png) | ![Asistente](docs/capturas/asistente.png) | ![Tutor](docs/capturas/tutor.png) |
 
 ---
 
@@ -47,7 +72,7 @@ StudyPlan es una app móvil (Android y iPhone) para que los estudiantes registre
 
 La app tiene **3 roles**, y cada uno ve pantallas distintas.
 
-### 🎓 Estudiante
+### Estudiante
 
 Navega con una barra inferior de 5 pestañas: **Inicio · Calendario · Hechas · Logros · Asistente**.
 
@@ -84,23 +109,23 @@ Navega con una barra inferior de 5 pestañas: **Inicio · Calendario · Hechas �
 - Cuando un tutor envía una solicitud, en Inicio aparece el aviso "X quiere ver tu avance", con los botones **Aceptar** y **Rechazar**.
 - Desde **Perfil → Tutor** se ve quién tiene acceso y se le puede **quitar** en cualquier momento.
 
-### 👨‍👩‍👧 Tutor
+### Tutor
 - Envía una **solicitud** escribiendo el correo del estudiante. Mientras no la acepte, ve "Solicitud enviada" y puede cancelarla.
 - Cuando el estudiante acepta, ve el resumen de su avance (pendientes, atrasadas, completadas y XP) y la lista de sus tareas con sus pasos.
 - Todo es de **solo lectura**: el tutor no puede crear, editar ni completar tareas del estudiante.
 
-### 🛠️ Administrador
+### Administrador
 - Administra el **catálogo de materias** (nombre y color), que usan todos los estudiantes.
 - Administra el **catálogo de logros** (nombre, descripción y XP requerido).
 - Este rol **no se elige al registrarse**: se asigna desde la consola de Firebase (ver [Administración](#administración-del-proyecto)).
 
-### 👤 Cuenta (todos los roles)
+### Cuenta (todos los roles)
 - Registro e inicio de sesión con **correo y contraseña** o con **Google**.
 - **Recuperar contraseña** con un enlace que llega al correo.
 - Editar nombre y correo, y cambiar la contraseña.
 - **Eliminar la cuenta** con todos sus datos (tareas, XP, logros y vínculos).
 
-### ✨ Detalles de experiencia
+### Detalles de experiencia
 - Funciona **sin internet**: Firestore guarda una copia local y sincroniza al volver la conexión.
 - Pantallas de carga con **esqueletos** en lugar de pantallas en blanco.
 - Animaciones cortas y sobrias (150–220 ms). Si el teléfono tiene activado **"Reducir movimiento"**, se desactivan.
@@ -224,6 +249,72 @@ Las reglas de **[`firestore.rules`](firestore.rules)** se aplican en el servidor
 
 ---
 
+## Distribución y ficha técnica
+
+StudyPlan se distribuye en **[Uptodown](ENLACE_UPTODOWN)**, una tienda independiente de apps para Android. El APK es de **release** (no de depuración) y está firmado con nuestra propia llave.
+
+### Ficha técnica
+
+| Dato | Valor |
+|---|---|
+| Nombre | StudyPlan |
+| Paquete | `com.diegohernandez.studyplan` |
+| Versión | 1.0.0 (versionCode 1) |
+| Fecha de compilación | 4 de diciembre de 2026 |
+| Android mínimo | 7.0 (API 24), definido en `android/app/build.gradle` (`minSdk`) |
+| Android objetivo | 16 (API 36) |
+| Arquitecturas | arm64-v8a, armeabi-v7a, x86_64 |
+| Tamaño | 56.67 MB |
+| Tipo de compilación | Release (`flutter build apk --release`) |
+
+### Firma (keystore)
+
+| Dato | Valor |
+|---|---|
+| Keystore | `studyplan-upload.jks` (fuera del repositorio) |
+| Alias | `upload` |
+| Firmante | `CN=Diego Hernandez` |
+| SHA-256 del certificado | `SHA256_CERTIFICADO` |
+
+Para comprobar que el APK publicado está firmado con nuestra llave:
+
+```bash
+apksigner verify --print-certs app-release.apk
+```
+
+Huellas del archivo publicado en Uptodown (para verificar que no fue modificado):
+
+| Hash | Valor |
+|---|---|
+| SHA-256 | `SHA256_APK` |
+| MD5 | `0c2186362b66977561ee24f537b75611` |
+
+### Permisos declarados
+
+Lista obtenida del APK final con `aapt dump permissions`. StudyPlan **no** pide SMS, contactos, ubicación, cámara, micrófono ni accesibilidad.
+
+| Permiso | Para qué se usa |
+|---|---|
+| `INTERNET` | Conectarse a Firebase (cuenta y datos), al asistente con IA y a la API de días feriados. |
+| `ACCESS_NETWORK_STATE` | Saber si hay conexión para sincronizar los cambios hechos sin internet. Lo agrega Firebase. |
+| `POST_NOTIFICATIONS` | Mostrar los recordatorios de entrega (Android 13 o superior pide permiso). |
+| `VIBRATE` | Que el recordatorio vibre al llegar. Lo agrega `flutter_local_notifications`. |
+| `READ_GSERVICES` | Lo agregan los servicios de Google que usa Firebase y el inicio de sesión con Google; no da acceso a datos personales. |
+| `USE_BIOMETRIC` / `USE_FINGERPRINT` | No los declaramos nosotros: los agrega la librería oficial de inicio de sesión con Google (Credential Manager), que soporta llaves de acceso con huella. StudyPlan no usa la huella ni lee datos biométricos. |
+| `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Permiso interno que Android crea para proteger la app; ninguna otra app lo puede usar. |
+
+---
+
+## Pruebas con usuarios
+
+Cada integrante probó la app con **10 usuarios** (20 en total), que la usaron en su propio teléfono y contestaron un formulario de usabilidad de 18 preguntas: 16 en escala del 1 (totalmente en desacuerdo) al 7 (totalmente de acuerdo), sobre facilidad de uso, claridad de la información, mensajes de error y satisfacción general, más 2 sobre la descarga e instalación, un comentario libre y una foto de evidencia.
+
+- Respuestas, gráficas y análisis: **[Resultados de las pruebas](ENLACE_PRUEBAS)**
+- Principales hallazgos: *(completar con el análisis)*
+- Mejoras propuestas a partir de los resultados: *(completar con el análisis)*
+
+---
+
 ## Instalación y ejecución
 
 ### Requisitos
@@ -281,7 +372,7 @@ La huella **SHA-1** de cada computadora que compila la app (y la de la llave de 
 
 ## Limitaciones conocidas
 
-- **Sin tiendas de apps:** se distribuye como APK; en iPhone solo se instala desde una Mac con Xcode.
+- **Sin Google Play ni App Store:** se distribuye en Uptodown (Android); en iPhone solo se instala desde una Mac con Xcode.
 - **Sin notificaciones push:** los recordatorios son locales y se programan en el teléfono.
 - **La IA funciona sin App Check:** Firebase App Check está en "No aplicado", porque Play Integrity y App Attest solo funcionan con apps publicadas en las tiendas o con cuenta de Apple de pago. Google empezará a exigirlo para Firebase AI Logic el **21 de enero de 2027**; a partir de esa fecha la IA necesitará tokens registrados por teléfono o publicar la app en una tienda.
 - **Límite gratuito de Gemini:** en el plan Spark, si se usa mucho en un día, el asistente deja de responder hasta el día siguiente.

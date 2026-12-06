@@ -1,16 +1,10 @@
-# Texto para compartir el APK
+ **StudyPlan**: organiza tus tareas sin que se te pase ninguna entrega.
 
-Cópialo y pégalo en WhatsApp, Classroom o donde lo compartas, junto con el archivo `app-release.apk`.
-
----
-
-📚 **StudyPlan**: organiza tus tareas sin que se te pase ninguna entrega.
-
-✅ Tareas con prioridad y pasos
-⏰ Recordatorios 1 día y 1 hora antes
-📅 Calendario con feriados
-🏅 XP, niveles y logros
-🤖 Asistente con IA para dividir tus tareas
+Tareas con prioridad y pasos
+Recordatorios 1 día y 1 hora antes
+Calendario con feriados
+XP, niveles y logros
+Asistente con IA para dividir tus tareas
 
 **Cómo instalarla (Android):**
 1. Descarga el archivo `StudyPlan.apk`.
