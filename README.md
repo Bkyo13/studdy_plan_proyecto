@@ -283,7 +283,7 @@ Huellas del archivo publicado en Uptodown (para verificar que no fue modificado)
 
 | Hash | Valor |
 |---|---|
-| SHA-256 | `SHA256_APK` |
+| SHA-256 | `fcf86ec448b0980a227f53770ca60ba64218a6946921685cbd24a4fd2fdf840e` |
 | MD5 | `0c2186362b66977561ee24f537b75611` |
 
 ### Permisos declarados
