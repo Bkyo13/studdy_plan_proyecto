@@ -304,11 +304,31 @@ Lista obtenida del APK final con `aapt dump permissions`. StudyPlan **no** pide 
 
 ## Pruebas con usuarios
 
-Cada integrante probó la app con aprox de 7 a 8 ** 15 usuarios** (15 en total), que la usaron en su propio teléfono y contestaron un formulario de usabilidad de 18 preguntas: 16 en escala del 1 (totalmente en desacuerdo) al 7 (totalmente de acuerdo), sobre facilidad de uso, claridad de la información, mensajes de error y satisfacción general, más 2 sobre la descarga e instalación, un comentario libre y una foto de evidencia.
+Probamos la app con **10 usuarios** (de una meta de 15), que la instalaron en su propio teléfono, la usaron y contestaron un formulario de usabilidad: 16 afirmaciones en escala del 1 (totalmente en desacuerdo) al 7 (totalmente de acuerdo) sobre facilidad de uso, claridad de la información y calidad de la interfaz, 2 preguntas sobre la descarga e instalación, un comentario libre y una foto de evidencia.
 
-- Respuestas, gráficas y análisis: **[Resultados de las pruebas](ENLACE_PRUEBAS)**
-- Principales hallazgos: *(completar con el análisis)*
-- Mejoras propuestas a partir de los resultados: *(completar con el análisis)*
+**Resultado global: 6.69 de 7.** El 100 % pudo descargar e instalar la app sin problemas.
+
+| Dimensión | Promedio (1–7) |
+|---|---|
+| Calidad de la información | 6.77 |
+| Utilidad del sistema | 6.72 |
+| Calidad de la interfaz | 6.50 |
+
+**Principales hallazgos**
+- La app es fácil de usar y de entender: lo mejor calificado fue la facilidad de uso y resolver errores (6.9).
+- Lo más bajo fue "tuvo todas las herramientas que esperaba" (6.3): los usuarios la entienden bien, pero esperan más funciones.
+- Los comentarios piden más personalización (colores y sonido de las notificaciones) y más fluidez.
+
+**Mejoras propuestas**
+- Tema personalizable (color principal y modo oscuro) y elegir el sonido y la anticipación de los recordatorios.
+- Mejorar la fluidez y reducir el tamaño del APK.
+- Nuevas herramientas: rachas, tareas que se repiten y widget en la pantalla de inicio.
+
+**Evidencia**
+- Análisis completo (PDF): [Análisis de resultados](https://drive.google.com/file/d/1oWtHeIuMDFgrqFCQrsJ_Ox9fyAMJoGrJ/view?usp=sharing)
+- Respuestas: [Hoja de respuestas](https://docs.google.com/spreadsheets/d/1bS_NGSO3ynSdGH16pKylrYu30uNFfOM24RPXhjZgljk/edit?gid=88181738)
+- Fotos de evidencia de uso: [Carpeta de Drive](https://drive.google.com/drive/folders/1WMvHwmPW9gYD0nMNsj3M4iNTtHslNp-C6g0By3l-zgE15KdrxgEpN3OrYE2C29fthc3JZ1Nc?usp=sharing)
+- Formulario: [Usabilidad de StudyPlan](https://docs.google.com/forms/d/e/1FAIpQLSeMswtyZgr23KRnBHiq-5eyd-sWzg91nStPUA4JrkbsCZ9RuA/viewform)
 
 ---
 
