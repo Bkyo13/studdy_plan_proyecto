@@ -271,7 +271,7 @@ StudyPlan se distribuye en **[Uptodown](ENLACE_UPTODOWN)**, una tienda independi
 | Keystore | `studyplan-upload.jks` (fuera del repositorio) |
 | Alias | `upload` |
 | Firmante | `CN=Diego Hernandez` |
-| SHA-256 del certificado | `SHA256_CERTIFICADO` |
+| SHA-256 del certificado | `f99e21f79529000d0d1906307da5506a21c09257909c4f88490e67642ca88f0d` |
 
 Para comprobar que el APK publicado está firmado con nuestra llave:
 
